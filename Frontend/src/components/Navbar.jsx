@@ -103,7 +103,7 @@ const Navbar = () => {
         <div className="md:hidden bg-blue-900 px-4 pt-2 pb-6 space-y-4 flex flex-col shadow-xl absolute w-full border-t border-blue-700">
           <Link to="/" onClick={() => setIsMenuOpen(false)} className={`font-semibold pb-2 border-b border-blue-700 ${isActive('/') ? 'text-yellow-400' : 'text-white'}`}>Home</Link>
           
-          {/* 👇 ITO RIN, CUSTOMER LANG ANG MAKAKAKITA SA MOBILE 👇 */}
+          {/*  ITO RIN, CUSTOMER LANG ANG MAKAKAKITA SA MOBILE  */}
           {user && user.role === 'customer' && (
             <>
               <Link to="/cart" onClick={() => setIsMenuOpen(false)} className={`font-semibold pb-2 border-b border-blue-700 ${isActive('/cart') ? 'text-yellow-400' : 'text-white'}`}>🛒 Cart</Link>
